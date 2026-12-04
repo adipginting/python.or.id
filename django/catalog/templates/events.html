@@ -1,0 +1,7 @@
+{% extends 'base.html' %}{% block title %}Acara · Python Indonesia{% endblock %}{% block body %}<div class="wrap"><div class="section-head"><h1>Acara Python</h1><p class="sub">Temukan kopdar, lokakarya, dan acara daring.</p></div>
+<form method="get" class="control-row"><label>Periode<select name="periode"><option value="">Akan datang</option><option value="lampau" {% if period == 'lampau' %}selected{% endif %}>Lampau</option><option value="perubahan" {% if period == 'perubahan' %}selected{% endif %}>Perubahan jadwal</option></select></label>
+<label>Kota<select name="kota"><option value="">Semua kota</option>{% for val in cities %}<option {% if val == city %}selected{% endif %}>{{ val }}</option>{% endfor %}</select></label>
+<label>Format<select name="format"><option value="">Semua format</option>{% for key,val in formats %}<option value="{{ key }}" {% if key == fmt %}selected{% endif %}>{{ val }}</option>{% endfor %}</select></label>
+<label>Tingkat<select name="tingkat"><option value="">Semua tingkat</option>{% for key,val in levels %}<option value="{{ key }}" {% if key == level %}selected{% endif %}>{{ val }}</option>{% endfor %}</select></label>
+<label>Cari acara<input type="search" name="q" value="{{ q }}"></label><button>Terapkan</button><a href="{% url 'events' %}">Reset</a></form>
+{% include 'event_cards.html' %}</div>{% endblock %}

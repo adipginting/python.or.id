@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: python-id-web
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://example.invalid/your-org/python-id-web.git
+    targetRevision: main
+    path: k8s/manifests
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: python-id
+  syncPolicy:
+    automated:
+      prune: false
+      selfHeal: true

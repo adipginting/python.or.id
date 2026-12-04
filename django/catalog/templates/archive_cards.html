@@ -1,0 +1,1 @@
+<div class="list">{% for entry in entries %}<article class="card"><p>{{ entry.original_date|date:"j F Y"|default:"Tanpa tanggal" }}</p><div><span class="chip">{{ entry.get_category_display }}</span><h3><a href="{% url 'archive_detail' entry.slug %}">{{ entry.title }}</a></h3><p>{{ entry.summary }}</p></div></article>{% empty %}<p>Tidak ada entri yang cocok.</p>{% endfor %}</div>
