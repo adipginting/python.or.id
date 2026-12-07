@@ -1,5 +1,9 @@
 # Deploy Python Indonesia with Argo CD
 
+> Retired: the offline prototype (`extras/`) was removed. For live traffic use
+> the Django path in `k8s/manifests-django/README.md`. Below is kept only until
+> the static `Application` is cut over.
+
 This workflow packages the offline prototype and serves it with unprivileged
 NGINX. It uses the existing private registry and the K3s node labeled
 `workload=production`. The Django app and its database have a separate

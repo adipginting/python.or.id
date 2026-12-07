@@ -87,4 +87,4 @@ uv run python django/manage.py seed_demo --data-file .config/django/seed.json
 The seed commands add missing rows. Use a fresh local database to preview the
 fictional catalog without rows from an earlier seed.
 
-See the [offline prototype](extras/README.md), [Kubernetes deployment guide](k8s/README.md), and [PostgreSQL sample database README](k8s/database/README.md).
+See the [Kubernetes deployment guide](k8s/README.md) and [PostgreSQL sample database README](k8s/database/README.md).
