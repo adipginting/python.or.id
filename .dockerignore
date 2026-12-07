@@ -1,0 +1,8 @@
+.venv/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+django/db.sqlite3
+django/staticfiles/
+.config/
+.git/

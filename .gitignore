@@ -3,5 +3,6 @@
 __pycache__/
 *.py[cod]
 /django/db.sqlite3
+/django/staticfiles/
 
 /.config/
